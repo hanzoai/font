@@ -38,7 +38,7 @@ on:
       - 'packages/zen/dist/presets.js'
       - 'packages/zen/dist/fonts/**'
       - 'packages/zen/dist/wasm/**'
-      - '.github/workflows/deploy.yml'
+      - '.hanzo/workflows/deploy.yml'
   workflow_dispatch:
 
 concurrency:
